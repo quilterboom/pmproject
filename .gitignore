@@ -33,3 +33,8 @@ coverage/
 check_notifications.ts
 test-*.js
 *.bak
+
+# 生产部署编排与镜像包（含明文凭据，绝不入库）
+docker-compose.server.yml
+pm-project-prod.tar
+tsconfig.tsbuildinfo
